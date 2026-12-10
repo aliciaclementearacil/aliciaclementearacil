@@ -23,8 +23,6 @@ Prácticas en un equipo de datos durante el máster, con vocación de continuida
 
 [LinkedIn](https://www.linkedin.com/in/alicia-clemente-1574b43aa/)
 
-Gmail: aliciaclemt@gmail.com
-
 <!--
 **aliciaclementearacil/aliciaclementearacil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
