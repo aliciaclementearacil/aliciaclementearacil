@@ -22,6 +22,7 @@ Prácticas en un equipo de datos durante el máster, con vocación de continuida
 ## 📫 Contacto
 
 [LinkedIn](https://www.linkedin.com/in/alicia-clemente-1574b43aa/)
+
 Gmail: aliciaclemt@gmail.com
 
 <!--
